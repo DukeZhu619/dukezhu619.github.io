@@ -28,7 +28,7 @@
     "hexo-theme-butterfly": "5.7.0",
     "hexo-theme-fluid": "^1.9.9",
     "hexo-theme-landscape": "^1.0.0",
-    "highlight.js": "^11.12.0",
+    "highlight.js": "^11.13.0",
     "markdown-it-mark": "^4.0.0"
   }
 }
